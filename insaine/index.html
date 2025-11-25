@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Establishing Link to Q-Mainframe [VM-16]...</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. The Boot Screen Overlay -->
+    <div id="boot-screen">
+        <pre id="boot-text"></pre>
+    </div>
+
+    <!-- 2. The Main Desktop Environment -->
+    <div id="desktop" class="hidden">
+        <!-- The 3D Qubit Sphere will be injected here by JS -->
+        <div id="three-canvas"></div>
+
+        <!-- 3. The Terminal Window -->
+        <div id="terminal-window" class="window draggable resizable">
+            <div class="title-bar">[V.M. Quantum Shell]</div>
+            <div class="content">
+                <div id="terminal-output"></div>
+                <div class="terminal-input-line">
+                    <span class="prompt">VM-16:/~$ </span>
+                    <input type="text" id="terminal-input" autofocus>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Window Templates (hidden by default) -->
+        <div id="about-window" class="window draggable resizable hidden">
+            <div class="title-bar">[USER_PROFILE: about.me]</div>
+            <div class="content">
+                <h2>// VIKAS MISHRA</h2>
+                <p>A systems engineer specializing in the synthesis of artificial intelligence and robust cloud infrastructure. My work explores the frontier of deep learning applications, from generative models to large-scale data analysis, with a core philosophy of building scalable, efficient, and impactful technology.</p>
+            </div>
+        </div>
+
+        <div id="projects-window" class="window draggable resizable hidden">
+            <div class="title-bar">[ARCHIVES: /projects/]</div>
+            <div class="content file-explorer">
+                <p>// Type 'run [filename]' in terminal</p>
+                <div class="file" data-filename="web_scraper.exe">Web_Scraping_&_Cloud_Infra.exe</div>
+                <div class="file" data-filename="style_transfer.exe">Neural_Image_Style_Transfer.exe</div>
+                <div class="file" data-filename="sentiment_analyzer.exe">Hate_Tweet_Classification.exe</div>
+            </div>
+        </div>
+        
+    </div>
+
+    <!-- Libraries and the OS Kernel -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
